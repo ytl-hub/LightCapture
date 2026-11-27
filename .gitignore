@@ -1,0 +1,13 @@
+dist/
+bin/
+obj/
+.vs/
+*.log
+*.mp4
+*.pdb
+*.user
+settings.xml
+test-results/
+
+# 本地个人收款资料不进入公开源码。
+assets/sponsor-*.jpg
